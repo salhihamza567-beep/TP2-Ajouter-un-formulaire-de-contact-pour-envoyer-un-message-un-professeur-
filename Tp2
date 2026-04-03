@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Contacter le professeur</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+form {
+  border: 1px solid black;
+  padding: 20px;
+  width: 300px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  margin-bottom: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Envoyer un message au professeur</h2>
+
+<form>
+
+  <label>Nom :</label><br>
+  <input type="text"><br><br>
+
+  <label>Email :</label><br>
+  <input type="email"><br><br>
+
+  <label>Message :</label><br>
+  <textarea rows="5"></textarea><br><br>
+
+  <input type="submit" value="Envoyer">
+</form>
+
+<br>
+<a href="index.html">⬅ Retour</a>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("prof").value = params.get("prof");
+</script>
+
+</body>
+</html>
